@@ -37928,6 +37928,17 @@
         "kind": "article"
       },
       {
+        "headline": "Atlantic Notes: Barnes, Knicks, Nets, Sixers",
+        "date": "2026-12-08",
+        "source_url": "https://www.hoopsrumors.com/",
+        "outlet": "hoopsrumors.com",
+        "reported_source": "Badge: SPECULATION; Hoops Rumors homepage read in this run (crawled 2026-12-08 17:38 UTC); section headline; new angles in the notes column: James L. Edwards III and Fred Katz of The Athletic debate the Knicks' concern level (seven vs three out of 10) and both believe a trade is likely before February's deadline, with Edwards viewing a deal involving a starter as a real possibility (as stated on the page); Adam Aaronson of PhillyVoice explains in a mailbag why he doesn't expect the Sixers to rush a trade to fortify their backup center spot once the trade season opens December 15 (as stated on the page). Barnes 54-point details in the same column are already in the store.",
+        "voice": null,
+        "voice_label": null,
+        "category": null,
+        "kind": "section"
+      },
+      {
         "headline": "Austin Reaves Considered Signing With Pistons Before Re-Signing With Lakers",
         "date": "2026-12-08",
         "source_url": "https://www.nbcsports.com/nba/news/nba-trade-rumors-2026-27-in-a-market-with-teams-looking-for-big-men-will-anthony-davis-be-available",
@@ -38115,6 +38126,17 @@
         "kind": "article"
       },
       {
+        "headline": "Jalen Brunson is short and unathletic. Which is fine.",
+        "date": "2026-12-08",
+        "source_url": "https://www.autodraft.pro/news?sport=nba",
+        "outlet": "autodraft.pro",
+        "reported_source": "Badge: CONFIRMED; AutoDraft Pro NBA news page read in this run (crawled 2026-12-08 17:37 UTC); SB Nation column, Dec 8, 2026 at 5:02 PM; a column on Jalen Brunson defying doubts about his size and athleticism on his way to NBA stardom.",
+        "voice": null,
+        "voice_label": null,
+        "category": null,
+        "kind": "article"
+      },
+      {
         "headline": "Jalen Duren (ankle sprain during hamstring rehab) out at least one more week",
         "date": "2026-12-08",
         "source_url": "https://darimarket.us/nba/injury-report",
@@ -38131,6 +38153,17 @@
         "source_url": "https://heavy.com/sports/nba/",
         "outlet": "heavy.com",
         "reported_source": "Badge: SPECULATION; Heavy on NBA headlines page read in this run (crawled 2026-12-08 15:50 UTC); no standalone article was opened for these items; Jalen Green made an honest admission after his Pelicans debut was spoiled by Stephen Curry's 47-point return.",
+        "voice": null,
+        "voice_label": null,
+        "category": null,
+        "kind": "article"
+      },
+      {
+        "headline": "Jalen Green Scores 19 Points in New Orleans Pelicans Debut Loss",
+        "date": "2026-12-08",
+        "source_url": "https://www.autodraft.pro/news?sport=nba",
+        "outlet": "autodraft.pro",
+        "reported_source": "Badge: CONFIRMED; AutoDraft Pro NBA news page read in this run (crawled 2026-12-08 17:37 UTC); Jalen Green delivered 19 points (7-12 FG, 3-6 3Pt, 2-2 FT), two rebounds, one assist and one steal in 28 minutes in his Pelicans debut on Monday, a 120-119 loss to the Warriors.",
         "voice": null,
         "voice_label": null,
         "category": null,
@@ -38181,11 +38214,44 @@
         "kind": "article"
       },
       {
+        "headline": "Josh Giddey (hamstring) won't play in Monday's game against the Nets",
+        "date": "2026-12-08",
+        "source_url": "https://darimarket.us/nba/injury-report",
+        "outlet": "darimarket.us",
+        "reported_source": "Badge: CONFIRMED; darimarket NBA injury report page read in this run (crawled 2026-12-08 17:37 UTC; as of Dec 8, 2026, 12:23 PM ET, from ESPN's NBA injury report); Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports (as stated on the page).",
+        "voice": null,
+        "voice_label": null,
+        "category": null,
+        "kind": "article"
+      },
+      {
         "headline": "Klay Thompson Gets Injury Explanation After Rare Struggle With Miami Heat",
         "date": "2026-12-08",
         "source_url": "https://heavy.com/sports/nba/",
         "outlet": "heavy.com",
         "reported_source": "Badge: SPECULATION; Heavy on NBA headlines page read in this run (crawled 2026-12-08 15:50 UTC); no standalone article was opened for these items; Klay Thompson got an injury explanation after a rare struggle with the Miami Heat, having rolled his left ankle against the Pacers.",
+        "voice": null,
+        "voice_label": null,
+        "category": null,
+        "kind": "article"
+      },
+      {
+        "headline": "Knicks Linked to Blockbuster Trade for Pelicans Star Trey Murphy III",
+        "date": "2026-12-08",
+        "source_url": "https://heavy.com/sports/nba/",
+        "outlet": "heavy.com",
+        "reported_source": "Badge: SPECULATION; Heavy on NBA headlines page read in this run (crawled 2026-12-08 17:37 UTC); no standalone article was opened for these items; The Knicks are linked to a blockbuster trade for Pelicans star Trey Murphy III.",
+        "voice": null,
+        "voice_label": null,
+        "category": null,
+        "kind": "article"
+      },
+      {
+        "headline": "Knicks Owner James Dolan Faces Backlash Over Patrick Ewing Snub",
+        "date": "2026-12-08",
+        "source_url": "https://heavy.com/sports/nba/",
+        "outlet": "heavy.com",
+        "reported_source": "Badge: SPECULATION; Heavy on NBA headlines page read in this run (crawled 2026-12-08 17:37 UTC); no standalone article was opened for these items; Knicks owner James Dolan faces backlash over a Patrick Ewing snub.",
         "voice": null,
         "voice_label": null,
         "category": null,
@@ -38241,6 +38307,17 @@
         "source_url": "https://heavy.com/sports/nba/",
         "outlet": "heavy.com",
         "reported_source": "Badge: SPECULATION; Heavy on NBA headlines page read in this run (crawled 2026-12-08 15:50 UTC); no standalone article was opened for these items; A Lakers trade idea sheds Austin Reaves to solve the team's depth problem.",
+        "voice": null,
+        "voice_label": null,
+        "category": null,
+        "kind": "article"
+      },
+      {
+        "headline": "Latest On Potential NBA Expansion",
+        "date": "2026-12-08",
+        "source_url": "https://www.hoopsrumors.com/",
+        "outlet": "hoopsrumors.com",
+        "reported_source": "Badge: CONFIRMED; Hoops Rumors homepage read in this run (crawled 2026-12-08 17:38 UTC); VOICE: Shams Charania (ESPN); article published December 8, 2026 10:14 am; Charania confirms the Laurie group has emerged as the frontrunner for the Las Vegas expansion franchise at around $12.5 billion ($10.5 billion franchise valuation plus about $2 billion for a new arena); one of the league's expansion committees will meet this week and could make a recommendation to the Board of Governors, which meets virtually next Wednesday (Dec. 16) to hear presentations on the Vegas and Seattle proposals; Seattle discussions have intensified, with Samantha Holloway the favorite and a Seattle bid expected to have to exceed $7 billion; the 2029/30 season is now considered the more likely start date; the NBA has discussed moving either the Timberwolves or Grizzlies to the East if two new Western Conference teams join.",
         "voice": null,
         "voice_label": null,
         "category": null,
@@ -38335,11 +38412,33 @@
         "kind": "article"
       },
       {
+        "headline": "Pelicans Not Engaging In Zion Trade Talks, Open To Offers On Several Others",
+        "date": "2026-12-08",
+        "source_url": "https://www.hoopsrumors.com/",
+        "outlet": "hoopsrumors.com",
+        "reported_source": "Badge: CONFIRMED; Hoops Rumors homepage read in this run (crawled 2026-12-08 17:38 UTC); VOICE: Shams Charania (ESPN); article published December 8, 2026 9:07 am; Charania reports the Pelicans haven't engaged in any trade discussions involving Zion Williamson, who is a 'mainstay' in New Orleans; the Pelicans are entertaining offers for Trey Murphy III, Herbert Jones, Jordan Poole and Bennedict Mathurin; the Pelicans have reportedly sought at least three first-round picks for Murphy and at least two for Jones; Poole is now on an expiring contract ($34MM) after averaging 13.4 PPG last season; Mathurin is expected to emerge as a trade candidate once he becomes eligible to be dealt next Tuesday (per Jake Fischer, as stated on the page).",
+        "voice": null,
+        "voice_label": null,
+        "category": null,
+        "kind": "article"
+      },
+      {
         "headline": "Positive Kyrie Irving Injury Update Announced By Mavericks Coach",
         "date": "2026-12-08",
         "source_url": "https://heavy.com/sports/nba/",
         "outlet": "heavy.com",
         "reported_source": "Badge: SPECULATION; Heavy on NBA headlines page read in this run (crawled 2026-12-08 15:50 UTC); no standalone article was opened for these items; A positive Kyrie Irving injury update was announced by the Mavericks coach.",
+        "voice": null,
+        "voice_label": null,
+        "category": null,
+        "kind": "article"
+      },
+      {
+        "headline": "Quenton Jackson (foot) expected to miss 10-to-12 weeks",
+        "date": "2026-12-08",
+        "source_url": "https://darimarket.us/nba/injury-report",
+        "outlet": "darimarket.us",
+        "reported_source": "Badge: CONFIRMED; darimarket NBA injury report page read in this run (crawled 2026-12-08 17:37 UTC; as of Dec 8, 2026, 12:23 PM ET, from ESPN's NBA injury report); Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star (as stated on the page).",
         "voice": null,
         "voice_label": null,
         "category": null,
@@ -38362,6 +38461,17 @@
         "source_url": "https://www.autodraft.pro/news?sport=nba",
         "outlet": "autodraft.pro",
         "reported_source": "Badge: CONFIRMED; AutoDraft Pro NBA news page read in this run (crawled 2026-12-08 15:50 UTC); Reed Sheppard is excelling in his third season with the Houston Rockets, establishing a vital bench role. Sheppard scored 18 points on 4-of-6 shooting from beyond the arc in a 121-110 win over the Phoenix Suns. Over his past three games, he has scored in double digits in each contest while shooting 63.6% from the field, 64.3% from 3-point range (9-of-14), and 85.7% from the free-throw line (6-of-7).",
+        "voice": null,
+        "voice_label": null,
+        "category": null,
+        "kind": "article"
+      },
+      {
+        "headline": "Reports: Vegas, Seattle NBA expansion winners could be ratified next week",
+        "date": "2026-12-08",
+        "source_url": "https://fieldlevelmedia.com/nba/reports-vegas-seattle-nba-expansion-winners-could-be-ratified-next-week/",
+        "outlet": "fieldlevelmedia.com",
+        "reported_source": "Badge: SPECULATION; Field Level Media article read in this run (crawled 2026-12-08 17:39 UTC; published Dec 8, 2026 11:58 am); Nancy Walton Laurie and Bill Laurie have emerged as the leaders to win the bid for ownership of the NBA's Las Vegas expansion franchise and could be awarded the team by Dec. 16, ESPN reported Tuesday (as stated on the page). The NBA is also nearing resolution in bidding for an expansion team in Seattle, though a winning bid might not be approved when the board of governors meets Dec. 16. The Lauries are expected to pay $10.5 billion for the team with up to $2 billion for a new arena; if approved, the Las Vegas and Seattle franchises would begin play in the 2029-30 season; Samantha Holloway is the top Seattle bidder with bidding eclipsed $7 billion (as stated on the page).",
         "voice": null,
         "voice_label": null,
         "category": null,
@@ -38434,6 +38544,28 @@
         "kind": "article"
       },
       {
+        "headline": "The Athletic Lists Major Concern for the Oklahoma City Thunder",
+        "date": "2026-12-08",
+        "source_url": "https://heavy.com/sports/nba/",
+        "outlet": "heavy.com",
+        "reported_source": "Badge: SPECULATION; Heavy on NBA headlines page read in this run (crawled 2026-12-08 17:37 UTC); no standalone article was opened for these items; The Athletic lists a major concern for the Oklahoma City Thunder, who are 11-12 and 10th in the Western Conference with injuries (Jaylin Williams, Chet Holmgren, Thomas Sorber, Jalen Williams) derailing the season (as stated on the page).",
+        "voice": null,
+        "voice_label": null,
+        "category": null,
+        "kind": "article"
+      },
+      {
+        "headline": "The Philadelphia 76ers Have a Potential Flaw Despite Being a Championship Contender",
+        "date": "2026-12-08",
+        "source_url": "https://heavy.com/sports/nba/",
+        "outlet": "heavy.com",
+        "reported_source": "Badge: SPECULATION; Heavy on NBA headlines page read in this run (crawled 2026-12-08 17:37 UTC); no standalone article was opened for these items; The 76ers are described as a championship contender with a potential flaw.",
+        "voice": null,
+        "voice_label": null,
+        "category": null,
+        "kind": "article"
+      },
+      {
         "headline": "Top NBA Coach Gives Pacers' Tyrese Haliburton Next-Level Analysis",
         "date": "2026-12-08",
         "source_url": "https://heavy.com/sports/nba/",
@@ -38456,11 +38588,33 @@
         "kind": "article"
       },
       {
+        "headline": "Victor Wembanyama Headlines NBA Cup Slate With Dominant Stats and High Projections",
+        "date": "2026-12-08",
+        "source_url": "https://www.autodraft.pro/news?sport=nba",
+        "outlet": "autodraft.pro",
+        "reported_source": "Badge: CONFIRMED; AutoDraft Pro NBA news page read in this run (crawled 2026-12-08 17:37 UTC); Wembanyama headlines tonight's NBA Cup semifinal slate as the top fantasy projection (64.02 points) against Memphis; averaging 31.4 points, 12.1 rebounds, 3.1 assists, 1.5 steals and 3.7 blocks per game, and 68.3 fantasy points over his last five games with 40 or more points in three of those contests.",
+        "voice": null,
+        "voice_label": null,
+        "category": null,
+        "kind": "article"
+      },
+      {
         "headline": "Warriors Called Out For Excessive Flopping",
         "date": "2026-12-08",
         "source_url": "https://heavy.com/sports/nba/",
         "outlet": "heavy.com",
         "reported_source": "Badge: SPECULATION; Heavy on NBA headlines seen in the search-results list read in this run (crawled 2026-12-08 11:37 UTC); no standalone article was opened for these items; The Golden State Warriors have been called out for excessive flopping.",
+        "voice": null,
+        "voice_label": null,
+        "category": null,
+        "kind": "article"
+      },
+      {
+        "headline": "Warriors Inch Closer To Jordan Poole Reunion After New Trade Rumors",
+        "date": "2026-12-08",
+        "source_url": "https://heavy.com/sports/nba/",
+        "outlet": "heavy.com",
+        "reported_source": "Badge: SPECULATION; Heavy on NBA headlines page read in this run (crawled 2026-12-08 17:37 UTC); no standalone article was opened for these items; The Warriors inch closer to a Jordan Poole reunion after new trade rumors.",
         "voice": null,
         "voice_label": null,
         "category": null,
